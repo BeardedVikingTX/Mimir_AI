@@ -1,0 +1,26 @@
+cat << 'EOF' > .gitignore
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local Databases, Workspaces & Models (Never push target recon or huge DBs)
+data/*
+!data/.gitkeep
+workspaces/*
+!workspaces/.gitkeep
+models/*
+!models/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+*.gguf
+*.bin
+
+# OS & Secrets
+.env
+.DS_Store
+*.log
+EOF
+touch data/.gitkeep workspaces/.gitkeep models/.gitkeep setup/__init__.py core/__init__.py
